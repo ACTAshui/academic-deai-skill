@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术写作去 AI 味"
+  short_description: "修改中英文论文的套话、防御性表述和数字堆砌，保留实证依据与作者语气"
+  default_prompt: "请用 $academic-deai 修改下面的论文段落，按作者原意写清结果与依据，保留数据和必要限定，直接给出改稿。"
